@@ -21,3 +21,5 @@ Welcome to the Home-Lab wiki!
     * Adding Local DNS Records
     * Troubleshooting
     * Changes 
+* TrueNAS
+* 
