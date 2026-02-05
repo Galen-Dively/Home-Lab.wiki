@@ -1,7 +1,6 @@
 Welcome to the Home-Lab wiki!
 
 * Overview
-  * Architecture Overview
   * Hardware Overview
   * Storage Overview
   * Network Overview
